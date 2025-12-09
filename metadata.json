@@ -1,0 +1,7 @@
+{
+  "name": "English Smart Learn",
+  "description": "A comprehensive English learning assistant for primary school students covering Units 1-6. Features interactive vocabulary, grammar summaries, AI pronunciation, and a conversational tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
